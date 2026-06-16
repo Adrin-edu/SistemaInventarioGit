@@ -35,6 +35,7 @@ int main(){
                 registrarEquipo();
                 break;
 
+            // Consulta de equipos
             case 2:
                 mostrarEquipo();
                 break;
