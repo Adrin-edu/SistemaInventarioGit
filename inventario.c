@@ -30,7 +30,7 @@ int main(){
         scanf("%d", &opcion);
 
         switch(opcion){
-
+            // Registro de equipos
             case 1:
                 registrarEquipo();
                 break;
